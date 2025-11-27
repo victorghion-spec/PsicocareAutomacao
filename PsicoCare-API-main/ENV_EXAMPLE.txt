@@ -1,0 +1,25 @@
+# ============================================
+# Arquivo de Exemplo de Variáveis de Ambiente
+# ============================================
+# Copie este arquivo para .env e configure os valores
+# IMPORTANTE: Nunca commite o arquivo .env no Git!
+
+# Configuração do Banco de Dados
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=psicocare
+
+# Configuração JWT
+JWT_SECRET=supersecret
+JWT_EXPIRES_IN=1d
+
+# Porta do Servidor
+PORT=3333
+
+# Chave PIX para Pagamentos
+CHAVE_PIX=victor.ghion2@gmail.com
+
+# Ambiente (development, production)
+NODE_ENV=development
+

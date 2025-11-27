@@ -1,0 +1,135 @@
+{
+  "id": "b51d0009-3c7c-43da-bcc3-48ff04ec85b6",
+  "version": "2.0",
+  "name": "PsicoCare",
+  "url": "http://localhost:8081",
+  "tests": [{
+    "id": "e743b1ea-d808-4402-ad3e-7b2497a992ca",
+    "name": "TC001 - Login com Sucesso",
+    "commands": [{
+      "id": "8ad8cf98-becd-4276-bd2c-186aed318b16",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "79d9a953-39d5-41a0-bc79-71551cd79c69",
+    "name": "TC002 - Preencher senha",
+    "commands": [{
+      "id": "fb0044cf-d6e2-437a-8094-5c378ea6858e",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8270cab5-811f-40cd-951b-000a1febe8b9",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2eb5a96c-f7e6-4101-a795-45a4a88868f9",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-textinput-11aywtz:nth-child(5)",
+      "targets": [
+        ["css=.css-textinput-11aywtz:nth-child(5)", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "12345678"
+    }, {
+      "id": "be83178f-0284-4472-bff7-82d3fb85d613",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bb975ed1-d0c2-4588-b2ab-48e85c174625",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-textinput-11aywtz:nth-child(4)",
+      "targets": [
+        ["css=.css-textinput-11aywtz:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "miguel@gmail.com"
+    }, {
+      "id": "7987f6ac-642e-4d32-bcf4-e6c2192bc096",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "87267c9d-a286-4eea-9b96-7de8dde0546d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.r-color-jwli3a",
+      "targets": [
+        ["css=.r-color-jwli3a", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div[4]/div", "xpath:idRelative"],
+        ["xpath=//div[4]/div", "xpath:position"]
+      ],
+      "value": "1"
+    }, {
+      "id": "56aa7415-a1d1-405b-a665-b68bc92a5b96",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "c10de7af-9125-4ccb-afe2-356e82e0a6dc",
+    "name": "TC003 - Preencher Senha",
+    "commands": [{
+      "id": "3a0a5017-238a-4801-9f20-8377ea3c2c59",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": "12345678"
+    }]
+  }, {
+    "id": "bec009f0-5c66-422b-9d50-6a979da4ac01",
+    "name": "TC004 - Clicar no botão Entrar",
+    "commands": [{
+      "id": "2851430d-9f4c-4026-bba8-ab80617f421c",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "6936c672-1891-4d89-b44d-f7fec7f05e56",
+    "name": "Pausa",
+    "commands": [{
+      "id": "60540a50-9c20-4f33-991d-b6f0677456fb",
+      "comment": "",
+      "command": "pause",
+      "target": "20",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "89f24f7b-439e-4aae-81e7-d048fd80d5ca",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["e743b1ea-d808-4402-ad3e-7b2497a992ca"]
+  }],
+  "urls": ["http://localhost:8081/"],
+  "plugins": []
+}

@@ -1,0 +1,21 @@
+tasks:
+  Run all tests:
+    command:
+      - python
+      - -m
+      - robot
+      - --outputdir=Results
+      - Tests/Robot
+
+condaConfigFile: conda.yaml
+
+environmentConfigs:
+  - conda.yaml
+
+artifactsDir: Results
+
+PATH:
+  - .
+  
+ignoreFiles:
+  - .gitignore
